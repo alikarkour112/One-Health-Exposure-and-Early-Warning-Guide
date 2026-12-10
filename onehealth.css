@@ -1,0 +1,219 @@
+
+/* RESPONSIVE NAVIGATION */
+
+.tabs {
+    flex-wrap: wrap;
+}
+
+
+/* GROUP HEADINGS */
+
+.grp {
+    font-size: 1rem;
+    margin: 16px 0 8px;
+    color: var(--mu);
+}
+
+
+/* PROGRESS BAR */
+
+.bar {
+    height: 10px;
+    background: var(--line);
+    border-radius: 6px;
+    margin: 6px 0;
+}
+
+.bar i {
+    display: block;
+    height: 100%;
+    border-radius: 6px;
+    background: linear-gradient(90deg, var(--ac), #e0a53a);
+}
+
+
+/* FILTERS */
+
+.filters select {
+    min-width: 200px;
+}
+
+
+/* HEADER DESIGN */
+
+header {
+    background: linear-gradient(135deg, #0b4f4a, #0f766e 55%, #2e9c8f);
+    color: #fff;
+    border: 0;
+    padding: 34px 0 0;
+}
+
+header h1 {
+    font-size: 2.1rem;
+    letter-spacing: -.5px;
+}
+
+header .sub {
+    color: #d6f1ed;
+    max-width: 680px;
+    margin-bottom: 18px;
+}
+
+
+/* STATISTICS */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 10px;
+    margin: 0 0 18px;
+}
+
+.stat {
+    background: rgba(255, 255, 255, .12);
+    border: 1px solid rgba(255, 255, 255, .2);
+    border-radius: 12px;
+    padding: 10px 14px;
+}
+
+.stat b {
+    display: block;
+    font-size: 1.6rem;
+    line-height: 1.2;
+}
+
+.stat span {
+    font-size: .85rem;
+    color: #d6f1ed;
+}
+
+
+/* HEADER NAVIGATION TABS */
+
+.tabs {
+    margin: 0;
+    gap: 4px;
+}
+
+.tab {
+    color: #d6f1ed;
+    border-radius: 10px 10px 0 0;
+    padding: 10px 16px;
+    font-weight: 600;
+}
+
+.tab[aria-selected=true] {
+    background: var(--bg);
+    color: var(--tx);
+    border-bottom-color: var(--bg);
+}
+
+
+/* CARD EFFECTS */
+
+.card {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .06);
+    transition: box-shadow .2s;
+}
+
+.card:hover {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, .1);
+}
+
+
+/* BUTTON HOVER EFFECTS */
+
+.opt:hover {
+    border-color: var(--ac);
+}
+
+
+/* MAIN CONTENT */
+
+main.wrap {
+    padding-top: 10px;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media(max-width:560px) {
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .tab {
+        padding: 8px 10px;
+        font-size: .9rem;
+    }
+}
+
+
+/* ABOUT SECTION */
+
+.about summary {
+    font-size: 1.1rem;
+    color: var(--tx);
+}
+
+.about h3 {
+    font-size: 1rem;
+    margin: 0 0 4px;
+    color: var(--ac);
+}
+
+.gh {
+    margin: 18px 0 8px !important;
+}
+
+
+/* VISION AND MISSION */
+
+.vm {
+    display: grid;
+    gap: 12px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    margin-top: 12px;
+}
+
+.vmc {
+    background: var(--acbg);
+    border-radius: 10px;
+    padding: 12px 16px;
+}
+
+.vmc p {
+    margin: 0;
+}
+
+
+/* SERVICES */
+
+.svc {
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+}
+
+.svc>div {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 10px 14px;
+}
+
+.svc b {
+    display: block;
+}
+
+.svc span {
+    color: var(--mu);
+    font-size: .92rem;
+}
+
+
+/* HOW-TO LISTS */
+
+.how li {
+    margin: 8px 0;
+}

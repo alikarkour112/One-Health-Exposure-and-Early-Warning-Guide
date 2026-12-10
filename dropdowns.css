@@ -1,0 +1,204 @@
+
+/* Dropdown UI: selects, collapsible cards, collapsible blocks */
+
+.dd-sel {
+    font: inherit;
+    color: var(--tx);
+    background: var(--card);
+    border: 1.5px solid var(--line);
+    border-radius: 10px;
+    padding: 10px 12px;
+    min-height: 46px;
+    width: 100%;
+    max-width: 460px;
+    display: block;
+}
+
+.dd-sel:focus-visible {
+    outline: 3px solid var(--ac);
+    outline-offset: 2px;
+}
+
+details.dd,
+details.dd2 {
+    margin: 0;
+    border: 0;
+    padding: 0;
+}
+
+details.dd>summary,
+details.dd2>summary {
+    list-style: none;
+    color: var(--tx);
+    position: relative;
+    padding-right: 64px;
+    min-height: 44px;
+}
+
+details.dd>summary::-webkit-details-marker,
+details.dd2>summary::-webkit-details-marker {
+    display: none;
+}
+
+details.dd>summary:after,
+details.dd2>summary:after {
+    content: "Show";
+    position: absolute;
+    right: 0;
+    top: 2px;
+    font-size: .78rem;
+    font-weight: 600;
+    color: var(--ac);
+    border: 1px solid var(--ac);
+    border-radius: 14px;
+    padding: 2px 10px;
+}
+
+details.dd[open]>summary:after,
+details.dd2[open]>summary:after {
+    content: "Hide";
+}
+
+details.dd>summary h3 {
+    display: inline;
+    margin: 0;
+}
+
+details.dd>summary .pathogen,
+details.dd>summary .bar {
+    display: block;
+}
+
+details.dd>.ddb {
+    padding-top: 6px;
+}
+
+details.dd2 {
+    background: var(--acbg);
+    border-radius: 10px;
+    padding: 8px 14px;
+}
+
+details.dd2>summary h4 {
+    display: inline;
+    margin: 0;
+}
+
+.pd>details.dd2.full {
+    grid-column: 1/-1;
+}
+
+.ddtools {
+    display: flex;
+    gap: 8px;
+    margin: 8px 0;
+}
+
+.ddtools button {
+    font: inherit;
+    font-size: .85rem;
+    color: var(--ac);
+    background: transparent;
+    border: 1px solid var(--ac);
+    border-radius: 14px;
+    padding: 4px 14px;
+    cursor: pointer;
+    min-height: 36px;
+}
+
+details.grpd>summary {
+    font-size: 1rem;
+    color: var(--mu);
+}
+
+details.grpd>summary h3 {
+    display: inline;
+    margin: 0;
+}
+
+details.grpd .cnt {
+    font-weight: 600;
+    font-size: .8rem;
+    color: var(--ac);
+    margin-left: 8px;
+}
+
+details.ddm {
+    margin: 10px 0;
+    border: 0;
+    padding: 0;
+    max-width: 520px;
+}
+
+details.ddm>summary {
+    list-style: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font: inherit;
+    color: var(--tx);
+    background: var(--card);
+    border: 1.5px solid var(--line);
+    border-radius: 10px;
+    padding: 10px 12px;
+    min-height: 46px;
+}
+
+details.ddm>summary::-webkit-details-marker {
+    display: none;
+}
+
+details.ddm>summary:after {
+    content: "\25BE";
+    margin-left: auto;
+    color: var(--mu);
+}
+
+details.ddm[open]>summary:after {
+    content: "\25B4";
+}
+
+details.ddm>summary:focus-visible {
+    outline: 3px solid var(--ac);
+    outline-offset: 2px;
+}
+
+.ddm-t {
+    font-weight: 700;
+}
+
+details.ddm .cnt {
+    font-size: .85rem;
+    color: var(--ac);
+}
+
+.ddm-panel {
+    border: 1.5px solid var(--line);
+    border-top: 0;
+    border-radius: 0 0 10px 10px;
+    background: var(--card);
+    padding: 6px 4px;
+    max-height: 320px;
+    overflow: auto;
+}
+
+.ddm-panel label {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    padding: 9px 10px;
+    cursor: pointer;
+    border-radius: 8px;
+    min-height: 44px;
+}
+
+.ddm-panel label:hover {
+    background: var(--acbg);
+}
+
+.ddm-panel input {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--ac);
+}
