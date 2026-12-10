@@ -119,3 +119,14 @@ Keep the folder structure unchanged, or the CSS and JS paths will break.
 ## Disclaimer
 
 Educational summaries only. Which infections occur depends on your region. For any bite, severe illness, difficulty breathing, confusion, heavy bleeding or high fever, get medical care immediately. Treat sick animals under a vet's diagnosis and use antibiotics only when prescribed.
+
+---
+
+## ملخص بالعربي
+
+موقع ثابت (HTML/CSS/JS) عن الأمراض المشتركة بين الإنسان والحيوان والبيئة (الصحة الواحدة). يوضح ماذا تفعل بعد التعرض لحيوان، وما العلامات التحذيرية قبل حدوث تفشٍّ، وكيف تحمي الحيوانات بدون الاعتماد على المضادات الحيوية.
+
+- **للتشغيل:** افتح الفولدر في الطرفية وشغّل `python -m http.server 8000` ثم افتح `http://localhost:8000`.
+- **للتعديل:** البيانات كلها في ملفات `assets/js` (أحدث الإضافات في `extras.js`). أضف مرضاً أو حيواناً بنفس النمط الموضح أعلاه.
+- **للنشر المجاني:** اسحب الفولدر على Netlify Drop أو استخدم GitHub Pages.
+- **تنبيه:** المحتوى تعليمي فقط ولا يغني عن الطبيب أو الطبيب البيطري، ويجب مراجعته مهنياً قبل النشر العام.
